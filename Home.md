@@ -2,13 +2,14 @@
 
 ## Background
 
-TEXT
+Veteran homelessness is an ongoing issue that affects the veterans community. Much has been done to assist veterans in need, but what does the landscape look like? Which states are leading the charge in reducing the number of veterans living on the street?
 
-[HunterSeven Website](https://hunterseven.org/)
+To answer these questions, Ethan Lang took a look at US Department of Housing and Urban Development data to put together a Tableau Dashboard.
 
 ## Deliverables
 
-### First Deliverable
+[Ethan Lang](https://www.linkedin.com/in/ethan-lang/) developed [this dashboard](https://public.tableau.com/app/profile/ethan.lang/viz/HomelessHeroes/HomelessHeroes) to provide people with an easy-to-follow snapshot of key metrics for veterans homeless across the country.
 
+## Dashboard
 
-Footer
+![image](https://user-images.githubusercontent.com/103294367/193713649-3cfa3ffe-1497-4bf6-860e-2f3b98d00d22.png)
