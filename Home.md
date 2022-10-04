@@ -8,7 +8,7 @@ To answer these questions, Ethan Lang took a look at US Department of Housing an
 
 ## Data
 
-[Here is a link ](https://github.com/VizForVets/Homelessness/blob/main/Veteran%20Data.xlsx) to the data that was used for this dashboard.
+[Here is a link ](https://github.com/VizForVets/Homelessness/raw/main/Veteran%20Data.xlsx) to the data that was used for this dashboard.
 
 ## Deliverables
 
